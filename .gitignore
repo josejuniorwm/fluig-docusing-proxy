@@ -1,0 +1,13 @@
+# Dependencias do Node
+node_modules/
+jwt_console_project/node_modules/
+
+# Variaveis de Ambiente e Chaves Privadas
+.env
+jwt_console_project/.env
+private.key
+jwt_console_project/private.key
+
+# Logs e arquivos de sistema (Opcional, mas recomendado)
+npm-debug.log*
+.DS_Store
